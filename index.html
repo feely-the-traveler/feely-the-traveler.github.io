@@ -47,12 +47,12 @@
   <nav class="nav__links" aria-label="Sections">
     <a href="#top">Home</a>
     <a href="#news">News</a>
+    <a href="#journey">Journey</a>
+    <a href="#exhibitions">Exhibitions</a>
     <a href="#who">Who</a>
     <a href="#philosophy">Philosophy</a>
     <a href="#design">Design</a>
     <a href="#behind">Behind</a>
-    <a href="#journey">Journey</a>
-    <a href="#exhibitions">Exhibitions</a>
   </nav>
 
   <div class="nav__cta">
@@ -78,12 +78,12 @@
   <div class="nav__mobile" id="navMobile">
     <a href="#top">Home</a>
     <a href="#news">News</a>
+    <a href="#journey">Journey</a>
+    <a href="#exhibitions">Exhibitions</a>
     <a href="#who">Who</a>
     <a href="#philosophy">Philosophy</a>
     <a href="#design">Design</a>
     <a href="#behind">Behind</a>
-    <a href="#journey">Journey</a>
-    <a href="#exhibitions">Exhibitions</a>
   </div>
 </header>
 
@@ -149,6 +149,40 @@
       <button class="pager__btn" id="newsPrev" type="button" aria-label="Previous page">&#8249;</button>
       <span class="pager__status" id="newsPagerStatus"></span>
       <button class="pager__btn" id="newsNext" type="button" aria-label="Next page">&#8250;</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ JOURNEY / GALLERY ============ -->
+<section class="sec" id="journey">
+  <div class="wrap">
+    <div class="sechead sechead--plain reveal">
+      <h2 class="sechead__title">The Journey</h2>
+      <p class="sechead__sub">Stories collected along the way. One feeling at a time.</p>
+    </div>
+
+    <div class="journey__toolbar reveal">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Chapters"></div>
+      <button class="tab tab--all" type="button" id="viewAll" aria-pressed="false">View all</button>
+    </div>
+    <div id="chapters"></div>
+  </div>
+</section>
+
+
+<!-- ============ EXHIBITIONS ============ -->
+<section class="sec sec--alt" id="exhibitions">
+  <div class="wrap">
+    <div class="sechead sechead--plain reveal">
+      <h2 class="sechead__title">Exhibitions</h2>
+      <p class="sechead__sub">Places Feely has traveled to be seen.</p>
+    </div>
+    <div class="exhibit-grid" id="exhibits"></div>
+    <div class="pager" id="exhibitsPager" hidden>
+      <button class="pager__btn" id="exhibitsPrev" type="button" aria-label="Previous page">&#8249;</button>
+      <span class="pager__status" id="exhibitsPagerStatus"></span>
+      <button class="pager__btn" id="exhibitsNext" type="button" aria-label="Next page">&#8250;</button>
     </div>
   </div>
 </section>
@@ -502,40 +536,6 @@
 
     </div>
 
-  </div>
-</section>
-
-
-<!-- ============ JOURNEY / GALLERY ============ -->
-<section class="sec" id="journey">
-  <div class="wrap">
-    <div class="sechead sechead--plain reveal">
-      <h2 class="sechead__title">The Journey</h2>
-      <p class="sechead__sub">Stories collected along the way. One feeling at a time.</p>
-    </div>
-
-    <div class="journey__toolbar reveal">
-      <div class="tabs" id="tabs" role="tablist" aria-label="Chapters"></div>
-      <button class="tab tab--all" type="button" id="viewAll" aria-pressed="false">View all</button>
-    </div>
-    <div id="chapters"></div>
-  </div>
-</section>
-
-
-<!-- ============ EXHIBITIONS ============ -->
-<section class="sec sec--alt" id="exhibitions">
-  <div class="wrap">
-    <div class="sechead sechead--plain reveal">
-      <h2 class="sechead__title">Exhibitions</h2>
-      <p class="sechead__sub">Places Feely has traveled to be seen.</p>
-    </div>
-    <div class="exhibit-grid" id="exhibits"></div>
-    <div class="pager" id="exhibitsPager" hidden>
-      <button class="pager__btn" id="exhibitsPrev" type="button" aria-label="Previous page">&#8249;</button>
-      <span class="pager__status" id="exhibitsPagerStatus"></span>
-      <button class="pager__btn" id="exhibitsNext" type="button" aria-label="Next page">&#8250;</button>
-    </div>
   </div>
 </section>
 
